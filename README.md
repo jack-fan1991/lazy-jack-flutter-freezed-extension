@@ -1,3 +1,9 @@
+# lazyJ flutter freezed extension
+
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/jackFan.lazy-jack-flutter-freezed?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=jackFan.lazy-jack-flutter-freezed) [![Installs](https://img.shields.io/visual-studio-marketplace/i/jackFan.lazy-jack-flutter-freezed)](https://marketplace.visualstudio.com/items?itemName=jackFan.lazy-jack-flutter-freezed)
+
+- **VS Code Marketplace**: [lazyJ flutter freezed extension](https://marketplace.visualstudio.com/items?itemName=jackFan.lazy-jack-flutter-freezed)
+
 ### Show for Freezed Classes
 Quick fixes will only be activated when a verified JSON string is selected.
 
